@@ -12,6 +12,6 @@
   "keywords": [],
   "license": "ISC",
   "dependencies": {
-    "mongoose": "^8.12.1"
+    "mongoose": "^8.24.1"
   }
 }
